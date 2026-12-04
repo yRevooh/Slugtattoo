@@ -14,7 +14,7 @@
 
 # 2. Introdução
 
-O presente relatório apresenta as atividades, a metodologia e os resultados obtidos no projeto **"Criação de um Site para Impulsionar Negócios"**, aplicado na prática ao desenvolvimento e aprimoramento da presença digital do estúdio de tatuagem local **Slug Tattoo** (localizado na Rua Marquês de Herval, 24 — Rio de Janeiro, RJ).
+O presente relatório apresenta as atividades, a metodologia e os resultados obtidos no projeto **"Criação de um Site para Impulsionar Negócios"**, aplicado na prática ao desenvolvimento e aprimoramento da presença digital do estúdio de tatuagem local **Slug Tattoo** (localizado na Rua Atiba, 100 — Cachambi, Rio de Janeiro, RJ).
 
 ## Objetivo do projeto
 O objetivo principal do projeto foi capacitar e apoiar microempreendedores locais na construção de uma presença digital estruturada, culminando na criação de um site institucional e portfólio funcional capaz de apresentar serviços, transmitir profissionalismo, facilitar o contato com clientes e ampliar o alcance do negócio na internet.
@@ -58,7 +58,7 @@ Após a base estrutural pronta, o foco voltou-se para desempenho, encontrabilida
   * **Portfólio interativo:** filtros por estilo (*Todos*, *Anime & Cartoon*, *Blackwork & Dark*, *Lettering*) e visualizador em tela cheia (*Lightbox*) com navegação por botões e teclado.
   * **Seção de Dúvidas Frequentes e Cuidados:** componente *accordion* interativo para reduzir dúvidas recorrentes antes e após a tatuagem.
   * **Gerador de Orçamento:** formulário com validação que organiza os dados do cliente (nome, estilo, parte do corpo, tamanho e ideia), copia a mensagem automaticamente e direciona para o Instagram oficial `@slug_tattoo`.
-  * **Mapa interativo:** integração com Google Maps apontando para o endereço do estúdio (*R. Marquês de Herval, 24 — RJ*).
+  * **Mapa interativo:** integração com Google Maps apontando para o endereço do estúdio (*Rua Atiba, 100 — Cachambi, RJ*).
 
 ### Etapa 5: Lançamento e Divulgação
 A etapa final tratou da publicação do site na internet e das estratégias para conectar o site aos canais de divulgação do negócio.
