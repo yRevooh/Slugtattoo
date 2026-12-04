@@ -1,0 +1,151 @@
+{
+  "studio": {
+    "name": "Slug Tattoo",
+    "badge": "Rio de Janeiro • Arte Autoral na Pele",
+    "heroTitle": "Traços marcantes que contam a",
+    "heroTitleHighlight": "sua história",
+    "heroSubtitle": "Estúdio especializado em Blackwork, Anime, Lettering e Dark Art. Atendimento com hora marcada, biossegurança rigorosa e projetos exclusivos feitos sob medida.",
+    "instagramHandle": "@slug_tattoo",
+    "instagramUrl": "https://www.instagram.com/slug_tattoo",
+    "footerText": "Estúdio de tatuagem autoral no Rio de Janeiro. Arte, biossegurança e identidade em cada traço."
+  },
+  "stats": [
+    {
+      "value": "100%",
+      "label": "Material Descartável"
+    },
+    {
+      "value": "Autoral",
+      "label": "Artes Personalizadas"
+    },
+    {
+      "value": "Cachambi • RJ",
+      "label": "Rua Atiba, 100"
+    }
+  ],
+  "about": {
+    "title": "Arte, técnica e respeito em cada sessão",
+    "description": "A Slug Tattoo nasceu para transformar referências pessoais em tatuagens de alto impacto visual, unindo traço firme, sombreado preciso e um ambiente acolhedor para quem faz a primeira ou a décima tatuagem.",
+    "features": [
+      {
+        "icon": "✦",
+        "title": "Biossegurança Rigorosa",
+        "description": "Agulhas e biqueiras 100% descartáveis, bancada esterilizada e tintas regulamentadas pela ANVISA."
+      },
+      {
+        "icon": "✎",
+        "title": "Projeto Sob Medida",
+        "description": "Cada desenho é adaptado à anatomia do seu corpo para garantir encaixe, durabilidade e leitura impecável."
+      },
+      {
+        "icon": "⏱",
+        "title": "Atendimento Dedicado",
+        "description": "Sessões agendadas com calma, orientação pré-sessão e acompanhamento completo na cicatrização."
+      }
+    ]
+  },
+  "styles": {
+    "title": "Estilos trabalhados no estúdio",
+    "subtitle": "Trabalhos pensados para destacar contraste, textura e personalidade.",
+    "items": [
+      {
+        "tag": "01",
+        "title": "Anime & Cartoon",
+        "description": "Personagens de mangá, animes e desenhos clássicos com hachuras, dinamismo e fidelidade aos traços originais."
+      },
+      {
+        "tag": "02",
+        "title": "Blackwork & Dark Art",
+        "description": "Composições intensas em preto sólido, pontilhismo e estética sombria com alto contraste e impacto visual."
+      },
+      {
+        "tag": "03",
+        "title": "Lettering & Chicano",
+        "description": "Caligrafias autorais, letras góticas e frases marcantes desenhadas para acompanhar o fluxo muscular."
+      },
+      {
+        "tag": "04",
+        "title": "Coberturas & Fechamentos",
+        "description": "Planejamento completo para fechamento de braço ou perna e renovação de tatuagens antigas."
+      }
+    ]
+  },
+  "portfolio": [
+    {
+      "src": "tatuagem01.jpg",
+      "title": "Arte Mangá em Blackwork",
+      "category": "anime",
+      "categoryLabel": "Anime & Mangá",
+      "alt": "Tatuagem estilo anime e mangá em blackwork no antebraço"
+    },
+    {
+      "src": "tatuagem002.jpg",
+      "title": "Sereia Autoral Sombreada",
+      "category": "blackwork",
+      "categoryLabel": "Blackwork",
+      "alt": "Tatuagem blackwork de sereia com detalhes em sombreado na coxa"
+    },
+    {
+      "src": "tatuagem03.jpg",
+      "title": "Caligrafia Gótica & Chicana",
+      "category": "lettering",
+      "categoryLabel": "Lettering",
+      "alt": "Tatuagem lettering gótico e caligrafia chicana na perna"
+    },
+    {
+      "src": "tatuagem04.jpg",
+      "title": "Dragon Ball — Goku & Shenlong",
+      "category": "anime",
+      "categoryLabel": "Anime",
+      "alt": "Tatuagem de anime Dragon Ball com Goku e dragão Shenlong em preto e cinza"
+    },
+    {
+      "src": "tatuagem05.jpg",
+      "title": "Street Cartoon \"Money\"",
+      "category": "anime",
+      "categoryLabel": "Cartoon & Lettering",
+      "alt": "Tatuagem cartoon estilo street com Pernalonga, Patolino e lettering Money"
+    },
+    {
+      "src": "tatuagem06.jpg",
+      "title": "Blackwork Orgânico Sombrio",
+      "category": "blackwork",
+      "categoryLabel": "Dark Art",
+      "alt": "Tatuagem dark art e blackwork orgânico no braço"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Como funciona o orçamento e o agendamento?",
+      "answer": "Preencha o formulário abaixo informando o estilo, a ideia, o local do corpo e o tamanho aproximado em centímetros. A partir disso, avaliamos o tempo de sessão e passamos o valor e as datas disponíveis pelo Instagram."
+    },
+    {
+      "question": "Quais cuidados devo ter antes da sessão?",
+      "answer": "Descanse bem na noite anterior, alimente-se antes de vir ao estúdio, hidrate a pele nos dias que antecedem a tatuagem e evite consumo excessivo de álcool 24 horas antes da sessão."
+    },
+    {
+      "question": "Como cuidar da tatuagem na cicatrização?",
+      "answer": "Lave delicadamente com sabonete neutro, seque sem esfregar, aplique uma camada fina da pomada recomendada e evite sol direto, praia, piscina e coçar as casquinhas durante os primeiros 15 a 20 dias."
+    },
+    {
+      "question": "Posso levar uma referência para criar uma arte exclusiva?",
+      "answer": "Sim! Você pode trazer referências de personagens, frases ou estilos que curte. Usamos suas ideias como base para montar uma composição personalizada que valorize o local escolhido."
+    }
+  ],
+  "location": {
+    "addressFull": "Rua Atiba, 100 — Cachambi, Rio de Janeiro - RJ",
+    "addressShort": "Rua Atiba, 100 — Cachambi, RJ",
+    "description": "Atendimento mediante agendamento prévio para garantir total exclusividade e conforto durante sua sessão.",
+    "mapQuery": "Rua Atiba, 100, Cachambi, Rio de Janeiro",
+    "hours": [
+      {
+        "days": "Segunda a Sábado",
+        "time": "10h às 20h (com hora marcada)"
+      },
+      {
+        "days": "Domingo",
+        "time": "Sob consulta"
+      }
+    ]
+  }
+}

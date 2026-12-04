@@ -12,13 +12,30 @@ Fortalecer a presença online de um microempreendimento local de tatuagem por me
 4. **Otimização e Funcionalidades** — SEO on-page (`meta description`, Open Graph, hierarquia de títulos, `alt` descritivos, `loading="lazy"`), filtros interativos de portfólio, lightbox com navegação por botões e teclado, FAQ em accordion, formulário inteligente de orçamento integrado ao Instagram (`@slug_tattoo`) e mapa interativo do Google Maps.
 5. **Lançamento e Divulgação** — Botão de compartilhamento nativo (Web Share API com fallback), links diretos para redes sociais e suporte pronto para publicação gratuita via **GitHub Pages**.
 
+## Painel do Estúdio (Gestão Sem Código)
+
+Para que o dono do estúdio consiga atualizar **fotos do portfólio, textos, endereço, horários e dúvidas frequentes** pelo celular ou computador sem mexer em código, o projeto inclui um painel próprio em:
+
+* **Site público:** https://yrevooh.github.io/Slugtattoo/
+* **Painel do Estúdio:** https://yrevooh.github.io/Slugtattoo/admin.html
+
+### Como gerar a Chave de Acesso (Token do GitHub) uma única vez
+1. No GitHub, acesse **Settings → Developer settings → Personal access tokens → Fine-grained tokens**.
+2. Clique em **Generate new token** e selecione apenas o repositório **`Slugtattoo`**.
+3. Em **Repository permissions**, altere **Contents** para **Read and write**.
+4. Gere o token, cole no campo **Chave de Acesso** em `admin.html` e marque *"Manter conectado neste aparelho"*.
+
 ## Estrutura de Arquivos
 
 ```text
 Slugtattoo/
 ├── index.html             # Estrutura semântica e SEO da página
 ├── style.css              # Design responsivo e identidade visual
-├── java.js                # Interatividade (filtros, lightbox, FAQ, orçamento, share)
+├── java.js                # Carregamento dinâmico (content.json) e interatividade
+├── content.json           # Conteúdo editável do site (textos, endereço, FAQ e portfólio)
+├── admin.html             # Painel administrativo sem código (/admin.html)
+├── admin.css              # Estilos do painel administrativo
+├── admin.js               # Upload/compressão de fotos e publicação via API do GitHub
 ├── RELATORIO_PROJETO.md   # Relatório Final estruturado conforme guia acadêmico
 ├── logotipo.png           # Identidade visual do estúdio
 ├── fundo.png              # Textura de fundo

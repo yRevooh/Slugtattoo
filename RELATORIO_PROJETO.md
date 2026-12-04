@@ -59,6 +59,7 @@ Após a base estrutural pronta, o foco voltou-se para desempenho, encontrabilida
   * **Seção de Dúvidas Frequentes e Cuidados:** componente *accordion* interativo para reduzir dúvidas recorrentes antes e após a tatuagem.
   * **Gerador de Orçamento:** formulário com validação que organiza os dados do cliente (nome, estilo, parte do corpo, tamanho e ideia), copia a mensagem automaticamente e direciona para o Instagram oficial `@slug_tattoo`.
   * **Mapa interativo:** integração com Google Maps apontando para o endereço do estúdio (*Rua Atiba, 100 — Cachambi, RJ*).
+  * **Painel Administrativo sem código (`/admin.html` + `content.json`):** interface própria para o empreendedor adicionar novas fotos do celular (com compressão automática para web), editar textos, endereço, horários e FAQ e publicar diretamente no GitHub Pages em 1 clique, sem precisar editar código.
 
 ### Etapa 5: Lançamento e Divulgação
 A etapa final tratou da publicação do site na internet e das estratégias para conectar o site aos canais de divulgação do negócio.
@@ -68,7 +69,7 @@ A etapa final tratou da publicação do site na internet e das estratégias para
 
 # 5. Resultados Alcançados
 
-* **Capacitação de microempreendedores e pequenas empresas:** Sim. Os participantes compreenderam como funciona a estrutura de um site profissional, como atualizar fotos do portfólio, ajustar textos e utilizar o canal digital em conjunto com as redes sociais para profissionalizar o atendimento.
+* **Capacitação de microempreendedores e pequenas empresas:** Sim. Além de compreender a estrutura do site, o empreendedor recebeu um **Painel Administrativo próprio (`/admin.html`)** conectado ao `content.json`, permitindo que ele mesmo troque textos, endereço, horários e adicione/remova fotos do portfólio pelo celular sem encostar em código.
 * **Criação de protótipos e sites funcionais para negócios locais:** Atendido integralmente. O projeto evoluiu de um protótipo simples para um site institucional completo, responsivo, acessível e funcional para o estúdio **Slug Tattoo**, hospedável gratuitamente via GitHub Pages.
 * **Maior visibilidade e alcance digital:** Com a implementação de boas práticas de SEO, tags Open Graph para compartilhamento em redes sociais, mapa de localização e fluxo simplificado de orçamento, o estúdio passou a contar com uma vitrine profissional pronta para receber e converter clientes vindos do Instagram e de buscas locais.
 * **Impacto social positivo e fortalecimento da economia local:** A iniciativa demonstrou como a tecnologia web de baixo custo (HTML/CSS/JS + hospedagem gratuita) democratiza o acesso à transformação digital para pequenos empreendedores, fortalecendo a geração de renda e a competitividade de negócios locais.
@@ -111,3 +112,4 @@ Para próximas edições do projeto, sugere-se:
 * **SEBRAE.** *Presença Digital: como posicionar sua pequena empresa na internet.* Disponível em: https://sebrae.com.br/
 * **GitHub Docs.** *Início rápido do GitHub Pages.* Disponível em: https://docs.github.com/pt/pages
 * **Repositório do Projeto Slug Tattoo.** Disponível em: https://github.com/yRevooh/Slugtattoo
+* **Site Publicado (GitHub Pages).** Disponível em: https://yrevooh.github.io/Slugtattoo/

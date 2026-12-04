@@ -54,24 +54,24 @@
         <section class="hero" aria-label="Apresentação do estúdio">
             <div class="hero-overlay" aria-hidden="true"></div>
             <div class="container hero-content reveal">
-                <div class="hero-badge">Rio de Janeiro • Arte Autoral na Pele</div>
+                <div class="hero-badge" data-cms="badge">Rio de Janeiro • Arte Autoral na Pele</div>
                 <img src="logotipo.png" alt="Slug Tattoo" class="hero-logo">
-                <h1 class="hero-title">Traços marcantes que contam a <span>sua história</span></h1>
-                <p class="hero-subtitle">
-                    Estúdio especializado em <strong>Blackwork</strong>, <strong>Anime</strong>, <strong>Lettering</strong> e <strong>Dark Art</strong>.
+                <h1 class="hero-title"><span data-cms="heroTitle">Traços marcantes que contam a</span> <span class="hero-highlight" data-cms="heroTitleHighlight">sua história</span></h1>
+                <p class="hero-subtitle" data-cms="heroSubtitle">
+                    Estúdio especializado em Blackwork, Anime, Lettering e Dark Art.
                     Atendimento com hora marcada, biossegurança rigorosa e projetos exclusivos feitos sob medida.
                 </p>
 
                 <div class="hero-actions">
                     <a href="#orcamento" class="btn btn-primary">Solicitar Orçamento</a>
                     <a href="#portfolio" class="btn btn-outline">Ver Portfólio</a>
-                    <a href="https://www.instagram.com/slug_tattoo" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="Abrir Instagram oficial da Slug Tattoo">
+                    <a href="https://www.instagram.com/slug_tattoo" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-cms-instagram-link aria-label="Abrir Instagram oficial da Slug Tattoo">
                         <img src="insta.png" alt="" class="btn-icon" aria-hidden="true">
-                        @slug_tattoo
+                        <span data-cms="instagramHandle">@slug_tattoo</span>
                     </a>
                 </div>
 
-                <div class="hero-stats" aria-label="Diferenciais do estúdio">
+                <div class="hero-stats" id="hero-stats" aria-label="Diferenciais do estúdio">
                     <div class="stat-item">
                         <strong>100%</strong>
                         <span>Material Descartável</span>
@@ -93,14 +93,14 @@
             <div class="container">
                 <div class="section-header reveal">
                     <span class="section-kicker">Sobre o Estúdio</span>
-                    <h2>Arte, técnica e respeito em cada sessão</h2>
-                    <p>
-                        A <strong>Slug Tattoo</strong> nasceu para transformar referências pessoais em tatuagens de alto impacto visual,
+                    <h2 data-cms="aboutTitle">Arte, técnica e respeito em cada sessão</h2>
+                    <p data-cms="aboutDescription">
+                        A Slug Tattoo nasceu para transformar referências pessoais em tatuagens de alto impacto visual,
                         unindo traço firme, sombreado preciso e um ambiente acolhedor para quem faz a primeira ou a décima tatuagem.
                     </p>
                 </div>
 
-                <div class="features-grid">
+                <div class="features-grid" id="features-grid">
                     <article class="feature-card reveal">
                         <div class="feature-icon" aria-hidden="true">✦</div>
                         <h3>Biossegurança Rigorosa</h3>
@@ -127,11 +127,11 @@
             <div class="container">
                 <div class="section-header reveal">
                     <span class="section-kicker">Especialidades</span>
-                    <h2>Estilos trabalhados no estúdio</h2>
-                    <p>Trabalhos pensados para destacar contraste, textura e personalidade.</p>
+                    <h2 data-cms="stylesTitle">Estilos trabalhados no estúdio</h2>
+                    <p data-cms="stylesSubtitle">Trabalhos pensados para destacar contraste, textura e personalidade.</p>
                 </div>
 
-                <div class="styles-grid">
+                <div class="styles-grid" id="styles-grid">
                     <article class="style-card reveal">
                         <span class="style-tag">01</span>
                         <h3>Anime &amp; Cartoon</h3>
@@ -229,8 +229,8 @@
 
                 <div class="portfolio-cta reveal">
                     <p>Quer ver mais trabalhos recentes e bastidores do estúdio?</p>
-                    <a href="https://www.instagram.com/slug_tattoo" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                        Acompanhar no Instagram @slug_tattoo
+                    <a href="https://www.instagram.com/slug_tattoo" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-cms-instagram-link>
+                        Acompanhar no Instagram <span data-cms="instagramHandle">@slug_tattoo</span>
                     </a>
                 </div>
             </div>
@@ -245,7 +245,7 @@
                     <p>Tudo o que você precisa saber antes e depois da sua sessão.</p>
                 </div>
 
-                <div class="faq-list">
+                <div class="faq-list" id="faq-list">
                     <div class="faq-item reveal">
                         <button class="faq-question" aria-expanded="false">
                             <span>Como funciona o orçamento e o agendamento?</span>
@@ -364,22 +364,22 @@
                     <div class="location-info reveal">
                         <span class="section-kicker">Onde Estamos</span>
                         <h2>Visite o estúdio</h2>
-                        <p class="address-highlight">Rua Atiba, 100 — Cachambi, Rio de Janeiro - RJ</p>
-                        <p>Atendimento mediante agendamento prévio para garantir total exclusividade e conforto durante sua sessão.</p>
+                        <p class="address-highlight" data-cms="addressFull">Rua Atiba, 100 — Cachambi, Rio de Janeiro - RJ</p>
+                        <p data-cms="locationDescription">Atendimento mediante agendamento prévio para garantir total exclusividade e conforto durante sua sessão.</p>
 
                         <div class="hours-box">
                             <h3>Horário de Atendimento</h3>
-                            <ul>
+                            <ul id="hours-list">
                                 <li><span>Segunda a Sábado</span><strong>10h às 20h (com hora marcada)</strong></li>
                                 <li><span>Domingo</span><strong>Sob consulta</strong></li>
                             </ul>
                         </div>
 
                         <div class="location-actions">
-                            <a href="https://www.google.com/maps/search/?api=1&query=Rua+Atiba,+100+-+Cachambi,+Rio+de+Janeiro+-+RJ" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <a id="maps-link" href="https://www.google.com/maps/search/?api=1&query=Rua+Atiba,+100+-+Cachambi,+Rio+de+Janeiro+-+RJ" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                                 Abrir no Google Maps
                             </a>
-                            <a href="https://www.instagram.com/slug_tattoo" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                            <a href="https://www.instagram.com/slug_tattoo" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-cms-instagram-link>
                                 Falar no Direct
                             </a>
                         </div>
@@ -387,6 +387,7 @@
 
                     <div class="map-container reveal">
                         <iframe
+                            id="maps-iframe"
                             title="Mapa de localização da Slug Tattoo na Rua Atiba, 100 - Cachambi, Rio de Janeiro"
                             src="https://maps.google.com/maps?q=Rua%20Atiba,%20100,%20Cachambi,%20Rio%20de%20Janeiro&t=&z=16&ie=UTF8&iwloc=&output=embed"
                             loading="lazy"
@@ -404,7 +405,7 @@
         <div class="container footer-inner">
             <div class="footer-brand">
                 <img src="logotipo.png" alt="Slug Tattoo" class="footer-logo">
-                <p>Estúdio de tatuagem autoral no Rio de Janeiro. Arte, biossegurança e identidade em cada traço.</p>
+                <p data-cms="footerText">Estúdio de tatuagem autoral no Rio de Janeiro. Arte, biossegurança e identidade em cada traço.</p>
             </div>
 
             <div class="footer-links">
@@ -418,16 +419,16 @@
 
             <div class="footer-social">
                 <h4>Redes &amp; Endereço</h4>
-                <p>Rua Atiba, 100 — Cachambi, RJ</p>
-                <a href="https://www.instagram.com/slug_tattoo" target="_blank" rel="noopener noreferrer" class="social-link">
+                <p data-cms="addressShort">Rua Atiba, 100 — Cachambi, RJ</p>
+                <a href="https://www.instagram.com/slug_tattoo" target="_blank" rel="noopener noreferrer" class="social-link" data-cms-instagram-link>
                     <img src="insta.png" alt="Instagram Slug Tattoo">
-                    <span>@slug_tattoo</span>
+                    <span data-cms="instagramHandle">@slug_tattoo</span>
                 </a>
             </div>
         </div>
         <div class="footer-bottom">
             <div class="container">
-                <p>&copy; <span id="ano-atual">2026</span> Slug Tattoo — Todos os direitos reservados.</p>
+                <p>&copy; <span id="ano-atual">2026</span> Slug Tattoo — Todos os direitos reservados. • <a href="admin.html" style="opacity:0.7;text-decoration:underline;">Área do Estúdio</a></p>
             </div>
         </div>
     </footer>

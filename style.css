@@ -316,7 +316,7 @@ a {
     font-weight: 700;
 }
 
-.hero-title span {
+.hero-title .hero-highlight {
     color: var(--accent);
 }
 

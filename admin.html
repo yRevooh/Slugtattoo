@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Painel do Estúdio | Slug Tattoo</title>
+    <link rel="icon" type="image/png" href="logotipo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <!-- Tela de Acesso -->
+    <section class="login-screen" id="login-screen">
+        <div class="login-card">
+            <img src="logotipo.png" alt="Slug Tattoo" class="login-logo">
+            <h1>Painel do Estúdio</h1>
+            <p class="login-subtitle">Edite fotos, textos, endereço e horários do site sem mexer em código.</p>
+
+            <form id="login-form">
+                <div class="field">
+                    <label for="token-input">Chave de Acesso (Token do GitHub)</label>
+                    <input type="password" id="token-input" placeholder="Cole aqui sua chave (github_pat_...)" autocomplete="off" required>
+                </div>
+
+                <label class="checkbox-row">
+                    <input type="checkbox" id="remember-token" checked>
+                    <span>Manter conectado neste aparelho</span>
+                </label>
+
+                <details class="advanced-box">
+                    <summary>Configurações do repositório (já preenchido)</summary>
+                    <div class="advanced-grid">
+                        <div class="field">
+                            <label for="repo-owner">Usuário</label>
+                            <input type="text" id="repo-owner" value="yRevooh" required>
+                        </div>
+                        <div class="field">
+                            <label for="repo-name">Repositório</label>
+                            <input type="text" id="repo-name" value="Slugtattoo" required>
+                        </div>
+                        <div class="field">
+                            <label for="repo-branch">Branch</label>
+                            <input type="text" id="repo-branch" value="main" required>
+                        </div>
+                    </div>
+                </details>
+
+                <button type="submit" class="btn btn-primary btn-full" id="btn-login">Entrar no Painel</button>
+                <div class="status-msg" id="login-status" role="status" aria-live="polite"></div>
+            </form>
+
+            <details class="help-box">
+                <summary>Como criar a Chave de Acesso (1ª vez)</summary>
+                <ol>
+                    <li>No GitHub, acesse <strong>Settings → Developer settings → Personal access tokens → Fine-grained tokens</strong>.</li>
+                    <li>Clique em <strong>Generate new token</strong> e escolha apenas o repositório <strong>Slugtattoo</strong>.</li>
+                    <li>Em <strong>Repository permissions</strong>, mude <strong>Contents</strong> para <strong>Read and write</strong>.</li>
+                    <li>Clique em <strong>Generate token</strong>, copie a chave e cole no campo acima.</li>
+                </ol>
+            </details>
+
+            <a href="index.html" class="back-link">← Voltar para o site</a>
+        </div>
+    </section>
+
+    <!-- Painel Principal -->
+    <div class="admin-app hidden" id="admin-app">
+        <header class="topbar">
+            <div class="topbar-inner">
+                <div class="topbar-brand">
+                    <img src="logotipo.png" alt="Slug Tattoo">
+                    <div>
+                        <strong>Painel Slug Tattoo</strong>
+                        <span id="repo-indicator">yRevooh/Slugtattoo</span>
+                    </div>
+                </div>
+
+                <div class="topbar-actions">
+                    <a href="index.html" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Ver Site</a>
+                    <button type="button" class="btn btn-ghost btn-sm" id="btn-logout">Sair</button>
+                </div>
+            </div>
+        </header>
+
+        <main class="admin-main">
+            <!-- Navegação por Abas -->
+            <nav class="tabs" role="tablist" aria-label="Seções editáveis">
+                <button class="tab-btn active" data-tab="portfolio" role="tab" aria-selected="true">📷 Portfólio (Fotos)</button>
+                <button class="tab-btn" data-tab="inicio" role="tab" aria-selected="false">🏠 Início &amp; Endereço</button>
+                <button class="tab-btn" data-tab="sobre" role="tab" aria-selected="false">✦ Sobre &amp; Estilos</button>
+                <button class="tab-btn" data-tab="faq" role="tab" aria-selected="false">❓ Dúvidas (FAQ)</button>
+            </nav>
+
+            <!-- ABA 1: PORTFÓLIO -->
+            <section class="tab-panel active" id="tab-portfolio">
+                <div class="panel-card highlight-card">
+                    <h2>Adicionar Nova Foto ao Portfólio</h2>
+                    <p class="hint">Escolha uma foto direto do celular ou computador. Ela é otimizada automaticamente para carregar rápido no site.</p>
+
+                    <div class="upload-grid">
+                        <label class="upload-dropzone" for="new-photo-file">
+                            <input type="file" id="new-photo-file" accept="image/*" hidden>
+                            <img id="new-photo-preview" class="upload-preview hidden" alt="Pré-visualização da nova foto">
+                            <div id="upload-placeholder" class="upload-placeholder">
+                                <span class="upload-icon">+</span>
+                                <strong>Clique para escolher uma foto</strong>
+                                <span>JPG, PNG ou WebP</span>
+                            </div>
+                        </label>
+
+                        <div class="upload-fields">
+                            <div class="field">
+                                <label for="new-photo-title">Título / Legenda da tatuagem *</label>
+                                <input type="text" id="new-photo-title" placeholder="Ex.: Samurai em Blackwork no antebraço">
+                            </div>
+
+                            <div class="field-row">
+                                <div class="field">
+                                    <label for="new-photo-category">Filtro / Categoria *</label>
+                                    <select id="new-photo-category">
+                                        <option value="anime">Anime &amp; Cartoon</option>
+                                        <option value="blackwork">Blackwork &amp; Dark</option>
+                                        <option value="lettering">Lettering</option>
+                                    </select>
+                                </div>
+                                <div class="field">
+                                    <label for="new-photo-label">Etiqueta exibida na foto</label>
+                                    <input type="text" id="new-photo-label" placeholder="Ex.: Blackwork, Anime, Dark Art">
+                                </div>
+                            </div>
+
+                            <button type="button" class="btn btn-primary" id="btn-add-photo">Adicionar Foto à Lista</button>
+                            <div class="status-msg" id="upload-status"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel-card">
+                    <div class="card-head">
+                        <h2>Fotos no Portfólio (<span id="portfolio-count">0</span>)</h2>
+                        <span class="hint">Você pode editar o título, mudar a ordem ou excluir.</span>
+                    </div>
+                    <div class="portfolio-admin-list" id="portfolio-admin-list"></div>
+                </div>
+            </section>
+
+            <!-- ABA 2: INÍCIO & ENDEREÇO -->
+            <section class="tab-panel" id="tab-inicio">
+                <div class="panel-card">
+                    <h2>Apresentação Principal (Topo do Site)</h2>
+                    <div class="field">
+                        <label for="f-badge">Etiqueta superior</label>
+                        <input type="text" id="f-badge">
+                    </div>
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="f-hero-title">Título principal (parte branca)</label>
+                            <input type="text" id="f-hero-title">
+                        </div>
+                        <div class="field">
+                            <label for="f-hero-highlight">Destaque do título (parte vermelha)</label>
+                            <input type="text" id="f-hero-highlight">
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="f-hero-subtitle">Texto de apresentação</label>
+                        <textarea id="f-hero-subtitle" rows="3"></textarea>
+                    </div>
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="f-insta-handle">Instagram (@)</label>
+                            <input type="text" id="f-insta-handle" placeholder="@slug_tattoo">
+                        </div>
+                        <div class="field">
+                            <label for="f-insta-url">Link do Instagram</label>
+                            <input type="url" id="f-insta-url" placeholder="https://www.instagram.com/slug_tattoo">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel-card">
+                    <h2>Destaques do Topo (3 caixinhas)</h2>
+                    <div id="stats-admin-list" class="stack-list"></div>
+                </div>
+
+                <div class="panel-card">
+                    <h2>Endereço, Mapa e Horários</h2>
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="f-address-full">Endereço completo (seção Localização)</label>
+                            <input type="text" id="f-address-full">
+                        </div>
+                        <div class="field">
+                            <label for="f-address-short">Endereço curto (rodapé)</label>
+                            <input type="text" id="f-address-short">
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="f-map-query">Busca do Google Maps (rua, número, bairro, cidade)</label>
+                        <input type="text" id="f-map-query">
+                    </div>
+                    <div class="field">
+                        <label for="f-location-desc">Observação de atendimento</label>
+                        <textarea id="f-location-desc" rows="2"></textarea>
+                    </div>
+
+                    <div class="subhead">
+                        <h3>Horários de Atendimento</h3>
+                        <button type="button" class="btn btn-ghost btn-sm" id="btn-add-hour">+ Adicionar horário</button>
+                    </div>
+                    <div id="hours-admin-list" class="stack-list"></div>
+
+                    <div class="field" style="margin-top: 18px;">
+                        <label for="f-footer-text">Texto curto do rodapé</label>
+                        <input type="text" id="f-footer-text">
+                    </div>
+                </div>
+            </section>
+
+            <!-- ABA 3: SOBRE & ESTILOS -->
+            <section class="tab-panel" id="tab-sobre">
+                <div class="panel-card">
+                    <h2>Sobre o Estúdio</h2>
+                    <div class="field">
+                        <label for="f-about-title">Título da seção</label>
+                        <input type="text" id="f-about-title">
+                    </div>
+                    <div class="field">
+                        <label for="f-about-desc">Descrição</label>
+                        <textarea id="f-about-desc" rows="3"></textarea>
+                    </div>
+                    <h3>Diferenciais (3 cards)</h3>
+                    <div id="features-admin-list" class="stack-list"></div>
+                </div>
+
+                <div class="panel-card">
+                    <h2>Estilos Trabalhados</h2>
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="f-styles-title">Título da seção</label>
+                            <input type="text" id="f-styles-title">
+                        </div>
+                        <div class="field">
+                            <label for="f-styles-subtitle">Subtítulo</label>
+                            <input type="text" id="f-styles-subtitle">
+                        </div>
+                    </div>
+                    <div id="styles-admin-list" class="stack-list"></div>
+                </div>
+            </section>
+
+            <!-- ABA 4: FAQ -->
+            <section class="tab-panel" id="tab-faq">
+                <div class="panel-card">
+                    <div class="card-head">
+                        <h2>Dúvidas Frequentes &amp; Cuidados</h2>
+                        <button type="button" class="btn btn-ghost btn-sm" id="btn-add-faq">+ Nova Pergunta</button>
+                    </div>
+                    <div id="faq-admin-list" class="stack-list"></div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Barra Fixa de Publicação -->
+        <div class="publish-bar">
+            <div class="publish-bar-inner">
+                <div class="publish-status" id="publish-status">
+                    <span class="dot" id="dirty-dot"></span>
+                    <span id="publish-text">Tudo sincronizado com o site.</span>
+                </div>
+                <button type="button" class="btn btn-primary" id="btn-publish">Salvar e Publicar no Site</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
