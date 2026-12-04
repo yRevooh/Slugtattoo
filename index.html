@@ -1,42 +1,454 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>tatuagem Slug</title>
+    <meta name="description" content="Slug Tattoo — Estúdio de tatuagem autoral no Rio de Janeiro. Especializado em Blackwork, Anime, Lettering e Dark Art. Confira nosso portfólio e solicite seu orçamento.">
+    <meta name="keywords" content="Slug Tattoo, tatuagem RJ, estúdio de tatuagem, blackwork, anime tattoo, lettering, tatuador Rio de Janeiro">
+    <meta name="author" content="Slug Tattoo">
+    <meta name="theme-color" content="#0d0d0f">
+
+    <!-- Open Graph / Redes Sociais (Etapa 5: Lançamento e Divulgação) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Slug Tattoo | Estúdio de Tatuagem no RJ">
+    <meta property="og:description" content="Arte na pele com identidade. Confira o portfólio de Blackwork, Anime, Lettering e Dark Art e peça seu orçamento.">
+    <meta property="og:image" content="logotipo.png">
+    <meta property="og:locale" content="pt_BR">
+
+    <title>Slug Tattoo | Estúdio de Tatuagem — Rio de Janeiro</title>
+
+    <link rel="icon" type="image/png" href="logotipo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>
-        <img src="logotipo.png" alt="">
-    </h1>
-    <p id="fotoinsta">
-        <img src="insta.png" alt="foto_istagram" onclick="link()">
-    </p>
-    <section>
-        PORTFÓLIO
-    </section>
-    <header id="tatuagens1">
-        <img src="tatuagem01.jpg" alt="tatu1">
-        <img src="tatuagem002.jpg" alt="tatu2">
-        <img src="tatuagem03.jpg" alt="tatu3">
- <div id="fotos2">
-        <img src="tatuagem04.jpg" alt="tatu4">
-        <img src="tatuagem05.jpg" alt="tatu5">
-        <img src="tatuagem06.jpg" alt="tatu6">
- </div>
-        
-    </header>
-    <div id="modal" onclick="fecharmodal()">
-    <img id="modal-img" src="" alt="">
+    <!-- Navegação Principal -->
+    <header class="navbar" id="topo">
+        <div class="container navbar-inner">
+            <a href="#topo" class="brand" aria-label="Slug Tattoo - Voltar ao início">
+                <img src="logotipo.png" alt="Logotipo Slug Tattoo" class="brand-logo">
+                <span class="brand-name">Slug <span>Tattoo</span></span>
+            </a>
 
-    </div>
-    <div id="endereço">
-        Nosso endereço: R. Marques Herval, 24 - RJ </br>
-    </div>
-    <footer>
-        &copy; Slug Tattoo
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu" aria-label="Navegação principal">
+                <a href="#sobre" class="nav-link">O Estúdio</a>
+                <a href="#estilos" class="nav-link">Estilos</a>
+                <a href="#portfolio" class="nav-link">Portfólio</a>
+                <a href="#cuidados" class="nav-link">Dúvidas</a>
+                <a href="#localizacao" class="nav-link">Localização</a>
+                <a href="#orcamento" class="btn btn-primary btn-sm">Pedir Orçamento</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção Hero -->
+        <section class="hero" aria-label="Apresentação do estúdio">
+            <div class="hero-overlay" aria-hidden="true"></div>
+            <div class="container hero-content reveal">
+                <div class="hero-badge">Rio de Janeiro • Arte Autoral na Pele</div>
+                <img src="logotipo.png" alt="Slug Tattoo" class="hero-logo">
+                <h1 class="hero-title">Traços marcantes que contam a <span>sua história</span></h1>
+                <p class="hero-subtitle">
+                    Estúdio especializado em <strong>Blackwork</strong>, <strong>Anime</strong>, <strong>Lettering</strong> e <strong>Dark Art</strong>.
+                    Atendimento com hora marcada, biossegurança rigorosa e projetos exclusivos feitos sob medida.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#orcamento" class="btn btn-primary">Solicitar Orçamento</a>
+                    <a href="#portfolio" class="btn btn-outline">Ver Portfólio</a>
+                    <a href="https://www.instagram.com/slug_tattoo" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="Abrir Instagram oficial da Slug Tattoo">
+                        <img src="insta.png" alt="" class="btn-icon" aria-hidden="true">
+                        @slug_tattoo
+                    </a>
+                </div>
+
+                <div class="hero-stats" aria-label="Diferenciais do estúdio">
+                    <div class="stat-item">
+                        <strong>100%</strong>
+                        <span>Material Descartável</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>Autoral</strong>
+                        <span>Artes Personalizadas</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>RJ</strong>
+                        <span>R. Marquês de Herval, 24</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section class="section" id="sobre">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">Sobre o Estúdio</span>
+                    <h2>Arte, técnica e respeito em cada sessão</h2>
+                    <p>
+                        A <strong>Slug Tattoo</strong> nasceu para transformar referências pessoais em tatuagens de alto impacto visual,
+                        unindo traço firme, sombreado preciso e um ambiente acolhedor para quem faz a primeira ou a décima tatuagem.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-card reveal">
+                        <div class="feature-icon" aria-hidden="true">✦</div>
+                        <h3>Biossegurança Rigorosa</h3>
+                        <p>Agulhas e biqueiras 100% descartáveis, bancada esterilizada e tintas regulamentadas pela ANVISA.</p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <div class="feature-icon" aria-hidden="true">✎</div>
+                        <h3>Projeto Sob Medida</h3>
+                        <p>Cada desenho é adaptado à anatomia do seu corpo para garantir encaixe, durabilidade e leitura impecável.</p>
+                    </article>
+
+                    <article class="feature-card reveal">
+                        <div class="feature-icon" aria-hidden="true">⏱</div>
+                        <h3>Atendimento Dedicado</h3>
+                        <p>Sessões agendadas com calma, orientação pré-sessão e acompanhamento completo na cicatrização.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Estilos / Serviços -->
+        <section class="section section-alt" id="estilos">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">Especialidades</span>
+                    <h2>Estilos trabalhados no estúdio</h2>
+                    <p>Trabalhos pensados para destacar contraste, textura e personalidade.</p>
+                </div>
+
+                <div class="styles-grid">
+                    <article class="style-card reveal">
+                        <span class="style-tag">01</span>
+                        <h3>Anime &amp; Cartoon</h3>
+                        <p>Personagens de mangá, animes e desenhos clássicos com hachuras, dinamismo e fidelidade aos traços originais.</p>
+                    </article>
+
+                    <article class="style-card reveal">
+                        <span class="style-tag">02</span>
+                        <h3>Blackwork &amp; Dark Art</h3>
+                        <p>Composições intensas em preto sólido, pontilhismo e estética sombria com alto contraste e impacto visual.</p>
+                    </article>
+
+                    <article class="style-card reveal">
+                        <span class="style-tag">03</span>
+                        <h3>Lettering &amp; Chicano</h3>
+                        <p>Caligrafias autorais, letras góticas e frases marcantes desenhadas para acompanhar o fluxo muscular.</p>
+                    </article>
+
+                    <article class="style-card reveal">
+                        <span class="style-tag">04</span>
+                        <h3>Coberturas &amp; Fechamentos</h3>
+                        <p>Planejamento completo para fechamento de braço ou perna e renovação de tatuagens antigas.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Portfólio -->
+        <section class="section" id="portfolio">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">Galeria de Trabalhos</span>
+                    <h2>Portfólio Slug Tattoo</h2>
+                    <p>Filtre por estilo e clique em qualquer foto para ampliar em tela cheia.</p>
+                </div>
+
+                <!-- Filtros interativos -->
+                <div class="portfolio-filters reveal" role="tablist" aria-label="Filtrar portfólio por estilo">
+                    <button class="filter-btn active" data-filter="todos" role="tab" aria-selected="true">Todos (6)</button>
+                    <button class="filter-btn" data-filter="anime" role="tab" aria-selected="false">Anime &amp; Cartoon</button>
+                    <button class="filter-btn" data-filter="blackwork" role="tab" aria-selected="false">Blackwork &amp; Dark</button>
+                    <button class="filter-btn" data-filter="lettering" role="tab" aria-selected="false">Lettering</button>
+                </div>
+
+                <!-- Grade de fotos -->
+                <div class="portfolio-grid" id="portfolio-grid">
+                    <figure class="portfolio-item reveal" data-category="anime" tabindex="0" role="button" aria-label="Ampliar: Tatuagem estilo Anime no antebraço">
+                        <img src="tatuagem01.jpg" alt="Tatuagem estilo anime e mangá em blackwork no antebraço" loading="lazy">
+                        <figcaption class="portfolio-caption">
+                            <span class="caption-tag">Anime &amp; Mangá</span>
+                            <strong>Arte Mangá em Blackwork</strong>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="portfolio-item reveal" data-category="blackwork" tabindex="0" role="button" aria-label="Ampliar: Sereia em Blackwork na coxa">
+                        <img src="tatuagem002.jpg" alt="Tatuagem blackwork de sereia com detalhes em sombreado na coxa" loading="lazy">
+                        <figcaption class="portfolio-caption">
+                            <span class="caption-tag">Blackwork</span>
+                            <strong>Sereia Autoral Sombreada</strong>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="portfolio-item reveal" data-category="lettering" tabindex="0" role="button" aria-label="Ampliar: Fechamento em Lettering Gótico na perna">
+                        <img src="tatuagem03.jpg" alt="Tatuagem lettering gótico e caligrafia chicana na perna" loading="lazy">
+                        <figcaption class="portfolio-caption">
+                            <span class="caption-tag">Lettering</span>
+                            <strong>Caligrafia Gótica &amp; Chicana</strong>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="portfolio-item reveal" data-category="anime" tabindex="0" role="button" aria-label="Ampliar: Goku SSJ4 e Shenlong no antebraço">
+                        <img src="tatuagem04.jpg" alt="Tatuagem de anime Dragon Ball com Goku e dragão Shenlong em preto e cinza" loading="lazy">
+                        <figcaption class="portfolio-caption">
+                            <span class="caption-tag">Anime</span>
+                            <strong>Dragon Ball — Goku &amp; Shenlong</strong>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="portfolio-item reveal" data-category="anime" tabindex="0" role="button" aria-label="Ampliar: Cartoon Street com Lettering">
+                        <img src="tatuagem05.jpg" alt="Tatuagem cartoon estilo street com Pernalonga, Patolino e lettering Money" loading="lazy">
+                        <figcaption class="portfolio-caption">
+                            <span class="caption-tag">Cartoon &amp; Lettering</span>
+                            <strong>Street Cartoon "Money"</strong>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="portfolio-item reveal" data-category="blackwork" tabindex="0" role="button" aria-label="Ampliar: Arte Dark Blackwork no braço">
+                        <img src="tatuagem06.jpg" alt="Tatuagem dark art e blackwork orgânico no braço" loading="lazy">
+                        <figcaption class="portfolio-caption">
+                            <span class="caption-tag">Dark Art</span>
+                            <strong>Blackwork Orgânico Sombrio</strong>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="portfolio-cta reveal">
+                    <p>Quer ver mais trabalhos recentes e bastidores do estúdio?</p>
+                    <a href="https://www.instagram.com/slug_tattoo" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                        Acompanhar no Instagram @slug_tattoo
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Dúvidas Frequentes e Cuidados -->
+        <section class="section section-alt" id="cuidados">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">Orientações</span>
+                    <h2>Dúvidas Frequentes &amp; Cuidados</h2>
+                    <p>Tudo o que você precisa saber antes e depois da sua sessão.</p>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Como funciona o orçamento e o agendamento?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Preencha o formulário abaixo informando o estilo, a ideia, o local do corpo e o tamanho aproximado em centímetros. A partir disso, avaliamos o tempo de sessão e passamos o valor e as datas disponíveis pelo Instagram.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Quais cuidados devo ter antes da sessão?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Descanse bem na noite anterior, alimente-se antes de vir ao estúdio, hidrate a pele nos dias que antecedem a tatuagem e evite consumo excessivo de álcool 24 horas antes da sessão.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Como cuidar da tatuagem na cicatrização?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Lave delicadamente com sabonete neutro, seque sem esfregar, aplique uma camada fina da pomada recomendada e evite sol direto, praia, piscina e coçar as casquinhas durante os primeiros 15 a 20 dias.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Posso levar uma referência para criar uma arte exclusiva?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Sim! Você pode trazer referências de personagens, frases ou estilos que curte. Usamos suas ideias como base para montar uma composição personalizada que valorize o local escolhido.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Orçamento / Contato -->
+        <section class="section" id="orcamento">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info reveal">
+                        <span class="section-kicker">Agendamento</span>
+                        <h2>Vamos tirar sua ideia do papel?</h2>
+                        <p>
+                            Preencha os detalhes da tatuagem que você imagina. Nosso gerador monta uma mensagem organizada
+                            automaticamente para você enviar direto no nosso Instagram e agilizar seu orçamento.
+                        </p>
+
+                        <ul class="contact-highlights">
+                            <li><strong>Resposta rápida:</strong> envie os dados completos em 1 clique.</li>
+                            <li><strong>Sem compromisso:</strong> tire dúvidas sobre tamanho, local e valores.</li>
+                            <li><strong>Divulgue:</strong> compartilhe o site com amigos que querem tatuar.</li>
+                        </ul>
+
+                        <button type="button" class="btn btn-ghost" id="btn-compartilhar">
+                            Compartilhar este site
+                        </button>
+                    </div>
+
+                    <form class="quote-form reveal" id="quote-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="nome">Seu nome *</label>
+                                <input type="text" id="nome" name="nome" placeholder="Ex.: João Silva" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="estilo">Estilo desejado *</label>
+                                <select id="estilo" name="estilo" required>
+                                    <option value="">Selecione um estilo</option>
+                                    <option value="Anime / Cartoon">Anime / Cartoon</option>
+                                    <option value="Blackwork / Dark Art">Blackwork / Dark Art</option>
+                                    <option value="Lettering / Chicano">Lettering / Chicano</option>
+                                    <option value="Cobertura / Fechamento">Cobertura / Fechamento</option>
+                                    <option value="Outro estilo">Outro estilo</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="local">Parte do corpo *</label>
+                                <input type="text" id="local" name="local" placeholder="Ex.: Antebraço, coxa, costas" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="tamanho">Tamanho aproximado (cm) *</label>
+                                <input type="text" id="tamanho" name="tamanho" placeholder="Ex.: 15 cm" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="ideia">Conte sua ideia *</label>
+                            <textarea id="ideia" name="ideia" rows="4" placeholder="Descreva o desenho, personagem, frase ou referências que você tem em mente..." required></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-full">Copiar Mensagem e Abrir Instagram</button>
+                        </div>
+
+                        <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Localização -->
+        <section class="section section-alt" id="localizacao">
+            <div class="container">
+                <div class="location-grid">
+                    <div class="location-info reveal">
+                        <span class="section-kicker">Onde Estamos</span>
+                        <h2>Visite o estúdio</h2>
+                        <p class="address-highlight">R. Marquês de Herval, 24 — Rio de Janeiro, RJ</p>
+                        <p>Atendimento mediante agendamento prévio para garantir total exclusividade e conforto durante sua sessão.</p>
+
+                        <div class="hours-box">
+                            <h3>Horário de Atendimento</h3>
+                            <ul>
+                                <li><span>Segunda a Sábado</span><strong>10h às 20h (com hora marcada)</strong></li>
+                                <li><span>Domingo</span><strong>Sob consulta</strong></li>
+                            </ul>
+                        </div>
+
+                        <div class="location-actions">
+                            <a href="https://www.google.com/maps/search/?api=1&query=R.+Marques+Herval,+24+-+Rio+de+Janeiro+-+RJ" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                Abrir no Google Maps
+                            </a>
+                            <a href="https://www.instagram.com/slug_tattoo" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                                Falar no Direct
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="map-container reveal">
+                        <iframe
+                            title="Mapa de localização da Slug Tattoo na Rua Marquês de Herval, 24 - Rio de Janeiro"
+                            src="https://maps.google.com/maps?q=Rua%20Marques%20Herval,%2024,%20Rio%20de%20Janeiro&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img src="logotipo.png" alt="Slug Tattoo" class="footer-logo">
+                <p>Estúdio de tatuagem autoral no Rio de Janeiro. Arte, biossegurança e identidade em cada traço.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <a href="#sobre">O Estúdio</a>
+                <a href="#estilos">Estilos</a>
+                <a href="#portfolio">Portfólio</a>
+                <a href="#cuidados">Dúvidas</a>
+                <a href="#orcamento">Orçamento</a>
+            </div>
+
+            <div class="footer-social">
+                <h4>Redes &amp; Endereço</h4>
+                <p>R. Marquês de Herval, 24 — RJ</p>
+                <a href="https://www.instagram.com/slug_tattoo" target="_blank" rel="noopener noreferrer" class="social-link">
+                    <img src="insta.png" alt="Instagram Slug Tattoo">
+                    <span>@slug_tattoo</span>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="ano-atual">2026</span> Slug Tattoo — Todos os direitos reservados.</p>
+            </div>
+        </div>
     </footer>
-</body>
+
+    <!-- Modal / Lightbox do Portfólio -->
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Visualização ampliada da tatuagem">
+        <button class="modal-close" id="modal-close" aria-label="Fechar visualização">&times;</button>
+        <button class="modal-nav modal-prev" id="modal-prev" aria-label="Imagem anterior">&#10094;</button>
+        <div class="modal-content">
+            <img id="modal-img" src="" alt="">
+            <div class="modal-meta">
+                <span id="modal-caption"></span>
+                <span id="modal-counter"></span>
+            </div>
+        </div>
+        <button class="modal-nav modal-next" id="modal-next" aria-label="Próxima imagem">&#10095;</button>
+    </div>
+
+    <!-- Botão Voltar ao Topo -->
+    <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo da página">&#8593;</button>
+
     <script src="java.js"></script>
+</body>
 </html>
