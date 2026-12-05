@@ -19,7 +19,6 @@ Site e portfólio do estúdio de tatuagem **Slug Tattoo** (Rua Atiba, 100 — Ca
 * `index.html`, `style.css`, `java.js` — site público.
 * `content.json` — textos, endereço, horários, dúvidas e lista de fotos do portfólio.
 * `admin.html`, `admin.css`, `admin.js` — painel de edição conectado ao GitHub.
-* `RELATORIO_PROJETO.md` — relatório final do projeto da faculdade.
 
 ## Como funciona o painel de edição
 
